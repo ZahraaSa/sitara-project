@@ -195,6 +195,7 @@ ALTER TABLE `news`
 --
 ALTER TABLE `users`
   ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `name` (`name`),
   ADD UNIQUE KEY `email` (`email`);
 
 --
